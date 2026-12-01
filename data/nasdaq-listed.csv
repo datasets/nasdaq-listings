@@ -25,6 +25,7 @@ AAPL,Apple Inc. - Common Stock
 AAPU,Direxion Daily AAPL Bull 2X ETF
 AARD,"Aardvark Therapeutics, Inc. - Common Stock"
 AAUB,Alpha Architect US Equity 4 ETF
+AAUD,Alpha Architect US Equity 5 ETF
 AAUS,Alpha Architect US Equity ETF
 AAVM,Alpha Architect Global Factor Equity ETF
 AAXJ,iShares MSCI All Country Asia ex Japan ETF
@@ -54,6 +55,7 @@ ACBH,Pacer Metaurus High Income Autocallable ETF
 ACCL,Acco Group Holdings Limited - Class A Ordinary Shares
 ACCV,Accelevation Holdings Corp. - Class A ordinary shares
 ACDC,ProFrac Holding Corp. - Class A Common Stock
+ACEM,American Century Emerging Markets Insights ETF
 ACEP,ARS Core Equity Portfolio ETF
 ACET,"Adicet Bio, Inc. - Common Stock"
 ACFN,"Acorn Energy, Inc. - Common Stock"
@@ -65,7 +67,6 @@ ACGLN,"Arch Capital Group Ltd. - Depositary Shares, each Representing a 1/1,000t
 ACGLO,"Arch Capital Group Ltd. - Depositary Shares Each Representing 1/1,000th Interest in a Share of5.45% Non-Cumulative Preferred Shares, Series F"
 ACHC,"Acadia Healthcare Company, Inc. - Common Stock"
 ACHP,Global X Asia Semiconductor ETF
-ACHV,"Achieve Life Sciences, Inc.  - Common Shares"
 ACIC,American Coastal Insurance Corporation - Common Stock
 ACIU,AC Immune SA - Common Stock
 ACIW,"ACI Worldwide, Inc. - Common Stock"
@@ -160,6 +161,8 @@ AGEN,Agenus Inc. - Common Stock
 AGGA,EA Astoria Beacon Dynamic Core US Fixed Income ETF
 AGIO,"Agios Pharmaceuticals, Inc. - Common Stock"
 AGIX,KraneShares Public-Private AI & Technology ETF
+AGLT,"Agility Robotics, Inc. - Ordinary Shares"
+AGLTW,"Agility Robotics, Inc. - Warrants"
 AGMB,AgomAb Therapeutics NV - ADRs representing one common share.
 AGMH,AGM Group Holdings Inc. - Class A Ordinary Shares
 AGMI,Themes Silver Miners ETF
@@ -196,6 +199,7 @@ AIFU,AIFU Inc. - Class A Ordinary Share
 AIIO,Robo.ai Inc. - Class B Ordinary Shares
 AIIOW,Robo.ai Inc. - Warrant
 AIIR,Air Global PLC - Ordinary shares
+AIL,GraniteShares 2x Long Anthropic Daily ETF
 AIMD,"Ainos, Inc. - Common Stock"
 AIMDW,"Ainos, Inc. - warrants"
 AIMG,Defiance AI Magnificent 10 ETF
@@ -229,9 +233,6 @@ AKTX,Akari Therapeutics Plc - American Depositary Shares
 ALAB,"Astera Labs, Inc. - Common Stock"
 ALAR,Alarum Technologies Ltd. - American Depositary Shares
 ALCO,"Alico, Inc. - Common Stock"
-ALDF,Aldel Financial II Inc. - Class A Ordinary Shares
-ALDFU,Aldel Financial II Inc. - Units
-ALDFW,Aldel Financial II Inc. - Warrants
 ALDX,"Aldeyra Therapeutics, Inc. - Common Stock"
 ALEC,"Alector, Inc. - Common Stock"
 ALF,Centurion Acquisition Corp. - Class A Ordinary Shares
@@ -304,7 +305,6 @@ AMLX,"Amylyx Pharmaceuticals, Inc. - Common Stock"
 AMOD,"Alpha Modus Holdings, Inc. - Class A Common Stock"
 AMODW,"Alpha Modus Holdings, Inc. - Warrant"
 AMPG,"Amplitech Group, Inc. - Common Stock"
-AMPGZ,"Amplitech Group, Inc. - Series B Right"
 AMPH,"Amphastar Pharmaceuticals, Inc. - Common Stock"
 AMPL,"Amplitude, Inc. - Class A Common Stock"
 AMRN,Amarin Corporation plc - American Depositary Shares
@@ -339,8 +339,16 @@ ANNA,"AleAnna, Inc. - Class A Common Stock"
 ANNAW,"AleAnna, Inc. - Warrant"
 ANNX,"Annexon, Inc. - common stock"
 ANPA,Rich Sparkle Holdings Limited - Ordinary Shares
+ANS,GraniteShares 2x Short Anthropic Daily ETF
+ANT,"Anthropic, PBC - Class A Common Stock"
 ANTA,Antalpha Platform Holding Company - Class A Ordinary Shares
+ANTC,Defiance 2X ANT Long Daily ETF
+ANTD,Direxion Daily Anthropic Bear 2X ETF
+ANTO,Direxion Daily Anthropic Bull 2X ETF
+ANTQ,Defiance 2X ANT Short Daily ETF
+ANTU,ProShares Ultra Anthropic
 ANTX,"AN2 Therapeutics, Inc. - Common Stock"
+ANTY,ProShares UltraShort Anthropic
 ANV,GraniteShares Autocallable NVDA ETF
 AOHY,Angel Oak High Yield Opportunities ETF
 AOSL,Alpha and Omega Semiconductor Limited - Common Shares
@@ -463,7 +471,6 @@ ATGL,Alpha Technology Group Limited - Class A Ordinary Shares
 ATHE,Alterity Therapeutics Limited - American Depositary Shares
 ATHR,"Aether Holdings, Inc. - Common Stock"
 ATLC,Atlanticus Holdings Corporation - Common Stock
-ATLCL,Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026
 ATLCP,"Atlanticus Holdings Corporation - 7.625% Series B Cumulative Perpetual Preferred Stock, no par value per share"
 ATLCZ,Atlanticus Holdings Corporation - 9.25% Senior Notes due 2029
 ATLO,Ames National Corporation - Common Stock
@@ -493,7 +500,6 @@ AUPH,Aurinia Pharmaceuticals Inc - Common Shares
 AUR,"Aurora Innovation, Inc.  - Class A Common Stock"
 AURA,"Aura Biosciences, Inc. - Common Stock"
 AURE,Aurelion Inc.  - Class A Ordinary Shares
-AUROW,"Aurora Innovation, Inc.  - Warrant"
 AUTL,Autolus Therapeutics plc - American Depositary Shares
 AUUD,Auddia Inc. - Common Stock
 AVAH,Aveanna Healthcare Holdings Inc. - Common Stock
@@ -522,6 +528,7 @@ AVX,Avax One Technology Ltd. - Common Shares
 AVXC,Avantis Emerging Markets ex-China Equity ETF
 AVXL,Anavex Life Sciences Corp. - Common Stock
 AVXX,Defiance Daily Target 2x Long AVAV ETF
+AVZO,"Avenzo Therapeutics, Inc. - Common Stock"
 AWRE,"Aware, Inc. - Common Stock"
 AXG,Solowin Holdings - Class A Ordinary Share
 AXGN,"Axogen, Inc. - Common Stock"
@@ -614,7 +621,6 @@ BEAGR,Bold Eagle Acquisition Corp. - Right
 BEAGU,Bold Eagle Acquisition Corp. - Units
 BEAM,Beam Therapeutics Inc. - Common Stock
 BEAT,"Heartbeam, Inc. - Common Stock"
-BEATW,"Heartbeam, Inc. - Warrant"
 BEDY,BNY Mellon Enhanced Dividend and Income ETF
 BEEM,Beam Global - Common Stock
 BEEP,Mobile Infrastructure Corporation - Common Stock
@@ -629,11 +635,11 @@ BESO,GSR Crypto Core3 ETF
 BETR,Better Home & Finance Holding Company - Class A Common Stock
 BETRW,Better Home & Finance Holding Company - Warrant
 BFC,Bank First Corporation - Common Stock
+BFLR,"BlueFlare, Inc. - Common Stock"
 BFLX,iShares Flexible Equity Active ETF
 BFRG,"Bullfrog AI Holdings, Inc. - Common Stock"
 BFRGW,"Bullfrog AI Holdings, Inc. - Warrants"
 BFRI,Biofrontera Inc. - Common Stock
-BFRIW,Biofrontera Inc. - Warrants
 BFST,"Business First Bancshares, Inc. - Common Stock"
 BGC,"BGC Group, Inc. - Class A Common Stock"
 BGCG,Baillie Gifford International Concentrated Growth ETF
@@ -691,9 +697,6 @@ BIYA,Baiya International Group Inc.  - Ordinary Shares
 BJDX,"Bluejay Diagnostics, Inc. - Common Stock"
 BJRI,"BJ's Restaurants, Inc. - Common Stock"
 BKCH,Global X Blockchain ETF
-BKHA,Black Hawk Acquisition Corporation - Class A Ordinary Shares
-BKHAR,Black Hawk Acquisition Corporation - Rights
-BKHAU,Black Hawk Acquisition Corporation - Units
 BKMI,BNY Mellon Municipal Intermediate ETF
 BKMS,BNY Mellon Municipal Short Duration ETF
 BKNG,Booking Holdings Inc. - Common Stock
@@ -796,7 +799,9 @@ BRLSW,Borealis Foods Inc. - Warrant
 BRLT,"Brilliant Earth Group, Inc. - Class A Common Stock"
 BRNX,BrenX Ltd. - Ordinary Shares
 BRNY,Burney U.S. Factor Rotation ETF
+BRRK,Bluerock Acquisition Corp. II - Class A Ordinary Shares
 BRRKU,Bluerock Acquisition Corp. II - Units
+BRRKW,Bluerock Acquisition Corp. II - Warrants
 BRRR,Coinshares Bitcoin ETF
 BRTM,B&R Technology Merger Corp. - Class A Ordinary Shares
 BRTMU,B&R Technology Merger Corp. - Units
@@ -855,7 +860,6 @@ BSVN,Bank7 Corp. - Common stock
 BSVO,EA Bridgeway Omni Small-Cap Value ETF
 BSY,"Bentley Systems, Incorporated - Class B Common Stock"
 BTBD,"BT Brands, Inc. - Common Stock"
-BTBDW,"BT Brands, Inc. - Warrant"
 BTBT,"Bit Digital, Inc. - Ordinary Share"
 BTCS,BTCS Inc. - Common Stock
 BTCT,BTC Digital Ltd. - Ordinary Shares
@@ -889,7 +893,6 @@ BWBBP,"Bridgewater Bancshares, Inc. - Depositary Shares, Each Representing a 1/1
 BWEN,"Broadwind, Inc. - Common Stock"
 BWFG,"Bankwell Financial Group, Inc. - Common Stock"
 BWIN,"The Baldwin Insurance Group, Inc. - Class A Common Stock"
-BWMN,Bowman Consulting Group Ltd. - Common Stock
 BXBL,"BOXABL, Inc.  - Common stock"
 BYAH,"Park Ha Biological Technology Co., Ltd. - Class A Ordinary Shares"
 BYFC,Broadway Financial Corporation - Class A Common Stock
@@ -941,6 +944,7 @@ CART,Maplebear Inc. - Common Stock
 CARY,Angel Oak Income ETF
 CARZ,First Trust S-Network Future Vehicles & Technology ETF
 CASH,"Pathward Financial, Inc. - Common Stock"
+CASK,"Sempreon, Inc. - Common Stock"
 CASS,"Cass Information Systems, Inc - Common Stock"
 CAST,"FreeCast, Inc. - Class A common stock"
 CASY,"Caseys General Stores, Inc. - Common Stock"
@@ -978,6 +982,7 @@ CCFE,Concourse Capital Focused Equity ETF
 CCG,Cheche Group Inc. - Class A Ordinary Shares
 CCGWW,Cheche Group Inc. - Warrant
 CCHH,CCH Holdings Ltd - Class A Ordinary Shares
+CCHP,Global X China Semiconductor ETF
 CCII,Cohen Circle Acquisition Corp. II - Class A Ordinary Shares
 CCIIU,Cohen Circle Acquisition Corp. II - Unit
 CCIIW,Cohen Circle Acquisition Corp. II - Warrant
@@ -991,9 +996,6 @@ CCSB,Carbon Collective Short Duration Green Bond ETF
 CCSI,"Consensus Cloud Solutions, Inc. - Common Stock"
 CCSO,Carbon Collective Climate Solutions U.S. Equity ETF
 CCTG,CCSC Technology International Holdings Limited - Class A Ordinary Shares
-CCXI,Churchill Capital Corp XI - Class A Ordinary Shares
-CCXIU,Churchill Capital Corp XI - Units
-CCXIW,Churchill Capital Corp XI - Warrants
 CD,Chaince Digital Holdings Inc. - American Ordinary Shares
 CDC,VictoryShares US EQ Income Enhanced Volatility Wtd ETF
 CDIG,City Different Investments Global Equity ETF
@@ -1005,7 +1007,6 @@ CDNA,"CareDx, Inc. - Common Stock"
 CDNL,Cardinal Infrastructure Group Inc. - Class A Common Stock
 CDNS,"Cadence Design Systems, Inc. - Common Stock"
 CDRO,"Codere Online Luxembourg, S.A. - Ordinary Shares"
-CDROW,"Codere Online Luxembourg, S.A. - Warrants"
 CDT,CDT Equity Inc. - Common Stock
 CDTG,CDT Environmental Technology Investment Holdings Limited - ordinary shares
 CDTTW,CDT Equity Inc. - Warrant
@@ -1117,7 +1118,6 @@ CLBK,"Columbia Financial, Inc. - Common Stock"
 CLBT,Cellebrite DI Ltd. - Ordinary Shares
 CLDX,"Celldex Therapeutics, Inc. - Common Stock"
 CLFD,"Clearfield, Inc. - Common Stock"
-CLGN,CollPlant Biotechnologies Ltd. - Ordinary Shares
 CLIK,Click Holdings Limited - Ordinary Share
 CLIR,ClearSign Technologies Corporation - Common Stock
 CLLS,Cellectis S.A. - American Depositary Shares
@@ -1138,6 +1138,7 @@ CLSKW,"CleanSpark, Inc. - Warrant"
 CLSM,ETC Cabana Target Leading Sector Moderate ETF
 CLST,"Catalyst Bancorp, Inc. - common stock"
 CLWT,Euro Tech Holdings Company Limited - Ordinary Shares
+CLYD,"Clywedog Therapeutics Holdings, Inc. - Common Stock"
 CLYM,"Climb Bio, Inc. - Common Stock"
 CMBO,Wayfinder Dynamic U.S. Interest Rate ETF
 CMCO,Columbus McKinnon Corporation - Common Stock
@@ -1251,6 +1252,7 @@ CRMD,CorMedix Inc. - Common Stock
 CRMG,Leverage Shares 2X Long CRM Daily ETF
 CRML,Critical Metals Corp. - Ordinary Shares
 CRMLW,Critical Metals Corp. - Warrants
+CRMN,Skyline Builders Group Holding Limited - Class A Ordinary Shares
 CRMT,"America's Car-Mart, Inc. - Common Stock"
 CRNC,Cerence Inc. - Common Stock
 CRNT,Ceragon Networks Ltd. - Ordinary Shares
@@ -1328,6 +1330,8 @@ CVV,CVD Equipment Corporation - Common Stock
 CWBC,Community West Bancshares - Common Stock
 CWCO,Consolidated Water Co. Ltd. - Ordinary Shares
 CWD,CaliberCos Inc. - Class A Common Stock
+CWPD,CWP Premium Dividend ETF
+CWPG,CWP Premium Growth ETF
 CWST,"Casella Waste Systems, Inc. - Class A Common Stock"
 CWY,GraniteShares YieldBOOST CRWV ETF
 CXAI,CXApp Inc. - Class A Common Stock
@@ -1348,6 +1352,7 @@ CZFS,"Citizens Financial Services, Inc. - Common Stock"
 CZNC,Citizens & Northern Corp - Common Stock
 CZR,"Caesars Entertainment, Inc. - Common Stock"
 CZWI,"Citizens Community Bancorp, Inc. - Common Stock"
+CZZL,Cizzle Brands Corporation - Common Stock
 DAAQ,Digital Asset Acquisition Corp. - Class A Ordinary shares
 DAAQU,Digital Asset Acquisition Corp. - Units
 DAAQW,Digital Asset Acquisition Corp. - Warrant
@@ -1361,6 +1366,7 @@ DALI,First Trust Dorsey Wright DALI Equity ETF
 DAPP,VanEck Digital Transformation ETF
 DARE,"Dare Bioscience, Inc. - Common Stock"
 DASH,"DoorDash, Inc. - Common Stock"
+DAU,GraniteShares Autocallable AMD ETF
 DAVE,Dave Inc.  - Class A Common Stock
 DAVEW,Dave Inc.  - Warrants
 DAVI,Davion Healthcare Plc - Ordinary Shares
@@ -1411,7 +1417,6 @@ DHC,Diversified Healthcare Trust  - Common Shares of Beneficial Interest
 DHCNI,Diversified Healthcare Trust  - 5.625% Senior Notes due 2042
 DHCNL,Diversified Healthcare Trust  - 6.25% Senior Notes Due 2046
 DIBS,"1stdibs.com, Inc. - Common Stock"
-DINE,Simplify Tax Aware Diversified Income Strategy ETF
 DIOD,Diodes Incorporated - Common Stock
 DIVD,Altrius Global Dividend ETF
 DJCO,Daily Journal Corp. (S.C.) - Common Stock
@@ -1454,6 +1459,7 @@ DOYU,DouYu International Holdings Limited - American Depositary Shares
 DPRO,Draganfly Inc. - Common Shares
 DPU,Nexpu Ltd. - Class A Ordinary Shares
 DPZ,Domino's Pizza Inc - Common Stock
+DRAC,GraniteShares Autocallable DRAM ETF
 DRDB,Roman DBDR Acquisition Corp. II - Ordinary shares
 DRDBU,Roman DBDR Acquisition Corp. II - Unit
 DRDBW,Roman DBDR Acquisition Corp. II - Warrants
@@ -1498,7 +1504,6 @@ DUOL,"Duolingo, Inc. - Class A Common Stock"
 DUOT,"Duos Technologies Group, Inc. - Common Stock"
 DUSG,U.S. Small Cap Growth Portfolio: ETF Class Shares
 DVGR,DAC 3D Dividend Growth ETF
-DVLT,Datavault AI Inc. - Common Stock
 DVLU,First Trust Dorsey Wright Momentum & Value ETF
 DVOL,First Trust Dorsey Wright Momentum & Low Volatility ETF
 DVQQ,WEBs QQQ Defined Volatility ETF
@@ -1529,7 +1534,6 @@ EBAY,eBay Inc. - Common Stock
 EBC,"Eastern Bankshares, Inc. - Common Stock"
 EBI,Longview Advantage ETF
 EBIZ,Global X E-commerce ETF
-EBMT,"Eagle Bancorp Montana, Inc. - Common Stock"
 EBON,Ebang International Holdings Inc. - Class A Ordinary Shares
 ECBK,"ECB Bancorp, Inc. - Common Stock"
 ECHO,EchoStar Corporation - Common stock
@@ -1611,6 +1615,7 @@ ENGS,Energys Group Limited - Ordinary Shares
 ENHE,iShares Enhanced Emerging Markets Active ETF
 ENHI,iShares Enhanced International Active ETF
 ENHU,iShares Enhanced Large Cap Core Active ETF
+ENHV,iShares Enhanced Large Cap Value Active ETF
 ENLT,Enlight Renewable Energy Ltd. - Ordinary Shares
 ENLV,Enlivex Ltd. - Ordinary Shares
 ENPH,"Enphase Energy, Inc. - Common Stock"
@@ -1623,6 +1628,7 @@ ENTG,"Entegris, Inc. - Common Stock"
 ENTX,Entera Bio Ltd. - Ordinary Shares
 ENVB,"Enveric Biosciences, Inc.  - Common Stock"
 ENVX,Enovix Corporation - Common Stock
+ENVXW,Enovix Corporation - Warrants
 ENZL,iShares MSCI New Zealand ETF
 EOCN,Eocene Ltd. - Ordinary Shares
 EOLS,"Evolus, Inc. - Common Stock"
@@ -1667,7 +1673,7 @@ ETOR,eToro Group Ltd. - Class A Common Shares
 ETRA,"Electra Therapeutics, Inc. - Common stock"
 ETS,Elite Express Holding Inc. - Class A Common Stock
 EU,enCore Energy Corp. - Common Stock
-EUDA,Euda Health Holdings Limited - Ordinary Shares
+EUDA,Euda Health Holdings Limited - Class A Ordinary Shares
 EUDAW,Euda Health Holdings Limited - Warrant
 EUFN,iShares MSCI Europe Financials ETF
 EURK,Eureka Acquisition Corp - Class A Ordinary Share
@@ -1686,6 +1692,8 @@ EVOXU,Evolution Global Acquisition Corp - Units
 EVOXW,Evolution Global Acquisition Corp - Warrants
 EVPF,Eaton Vance Preferred Securities and Income ETF
 EVRG,"Evergy, Inc. - Common Stock"
+EVRL,Everli Global Holdings - Class A Common Stock
+EVRLW,Everli Global Holdings - Warrant
 EVSD,Eaton Vance Short Duration Income ETF
 EVYM,Eaton Vance High Income Municipal ETF
 EWAV,East West Ave Acquisition Corp. - Common Stock
@@ -1713,7 +1721,6 @@ EYPT,"EyePoint, Inc. - Common Stock"
 EZGO,EZGO Technologies Ltd. - Ordinary Shares
 EZMO,AlphaDroid Broad Markets Momentum ETF
 EZPW,"EZCORP, Inc. - Class A Non-Voting Common Stock"
-EZRA,"Reliance Global Group, Inc. - Common Stock"
 EZRO,AlphaDroid Defensive Sector Rotation ETF
 FA,First Advantage Corporation - Common Stock
 FAAA,Fidelity AAA CLO ETF
@@ -1767,8 +1774,9 @@ FCUV,Focus Universal Inc. - Common Stock
 FCVT,First Trust SSI Strategic Convertible Securities ETF
 FDBC,"Fidelity D & D Bancorp, Inc. - Common Stock"
 FDCF,Fidelity Disruptive Communications ETF
-FDFF,Fidelity Disruptive Finance ETF
-FDIF,Fidelity Disruptors ETF
+FDGX,First Digital Acquisition Corp Ltd. - Class A Ordinary Shares
+FDGXU,First Digital Acquisition Corp Ltd. - Units
+FDGXW,First Digital Acquisition Corp Ltd. - Warrants
 FDIG,Fidelity Crypto Industry and Digital Payments ETF
 FDIQ,Invesco Bloomberg Financial Data Providers ETF
 FDIV,MarketDesk Focused U.S. Dividend ETF
@@ -1876,8 +1884,6 @@ FMACU,Future Money Acquisition Corporation - Units
 FMAO,"Farmers & Merchants Bancorp, Inc. - Common Stock"
 FMB,First Trust Managed Municipal ETF
 FMBH,"First Mid Bancshares, Inc. - Common Stock"
-FMED,Fidelity Disruptive Medicine ETF
-FMET,Fidelity Metaverse ETF
 FMFC,Kandal M Venture Limited - Class A ordinary Shares
 FMHI,First Trust Municipal High Income ETF
 FMNB,Farmers National Banc Corp. - Common Stock
@@ -1886,7 +1892,6 @@ FMSTW,Foremost Clean Energy Ltd. - Warrant
 FMTM,MarketDesk Focused U.S. Momentum ETF
 FMUB,Fidelity Municipal Bond Opportunities ETF
 FMUN,Fidelity Systematic Municipal Bond Index ETF
-FNGR,"FingerMotion, Inc. - common stock"
 FNK,First Trust Mid Cap Value AlphaDEX Fund
 FNKO,"Funko, Inc. - Class A Common Stock"
 FNLC,"First Bancorp, Inc (ME) - Common Stock"
@@ -1897,7 +1902,7 @@ FNWD,Finward Bancorp - common stock
 FNX,First Trust Mid Cap Core AlphaDEX Fund
 FNY,First Trust Mid Cap Growth AlphaDEX Fund
 FOCL,"EDAP TMS S.A. - American Depositary Shares, each representing One Ordinary Share"
-FOFO,"Hang Feng Technology Innovation Co., Ltd. - Ordinary Shares"
+FOFO,"Hang Feng Technology Innovation Co., Ltd. - Class A Ordinary Shares"
 FORM,"FormFactor, Inc. - Common Stock"
 FORR,"Forrester Research, Inc. - Common Stock"
 FORTY,Formula Systems (1985) Ltd. - American Depositary Shares
@@ -2032,7 +2037,7 @@ GBDC,"Golub Capital BDC, Inc. - Closed End Fund"
 GBFH,GBank Financial Holdings Inc. - Common Stock
 GBLI,"Global Indemnity Group, LLC - Class A Common Shares"
 GBUG,Sprott Active Gold & Silver Miners ETF
-GCBC,"Greene County Bancorp, Inc. - Common Stock"
+GCBC,"Greene Bancorp, Inc. - Common Stock"
 GCGR,General Catalyst Global Resilience Merger Corp. - Class A Ordinary Shares
 GCGRU,General Catalyst Global Resilience Merger Corp. - Units
 GCGRW,General Catalyst Global Resilience Merger Corp. - Warrants
@@ -2069,7 +2074,7 @@ GERN,Geron Corporation - Common Stock
 GEVG,Leverage Shares 2X Long GEV Daily ETF
 GEVO,"Gevo, Inc. - Common Stock"
 GEW,Cambria Global EW ETF
-GFAI,"Guardforce AI Co., Limited - Ordinary Shares"
+GFAI,"Guardforce AI Co., Limited - Class A Ordinary Shares"
 GFLW,VictoryShares Free Cash Flow Growth ETF
 GFS,GlobalFoundries Inc. - Ordinary Share
 GFUZ,General Fusion Group Ltd. - Common Shares
@@ -2125,6 +2130,7 @@ GLUE,"Monte Rosa Therapeutics, Inc. - Common Stock"
 GLWG,Leverage Shares 2X Long GLW Daily ETF
 GLXG,Galaxy Payroll Group Limited - Class A Ordinary Shares
 GLXY,Galaxy Digital Inc. - Class A common stock
+GM,General Motors Company - Common Stock
 GMAB,Genmab A/S - American Depositary Shares
 GMEX,GMEX ROBOTICS CORPORATION - Class A Ordinary Shares
 GMHS,Gamehaus Holdings Inc. - Class A Ordinary Shares
@@ -2135,7 +2141,6 @@ GNMA,iShares GNMA Bond ETF
 GNOM,Global X Genomics & Biotechnology ETF
 GNPX,"Genprex, Inc. - Common Stock"
 GNSS,Genasys Inc. - Common Stock
-GNTA,Genenta Science S.p.A. - American Depositary Shares
 GNTX,Gentex Corporation - Common Stock
 GO,Grocery Outlet Holding Corp. - Common Stock
 GOAI,Eva Live Inc. - Common Stock
@@ -2174,7 +2179,7 @@ GRAG,Leverage Shares 2X Long GRAB Daily ETF
 GRAL,"GRAIL, Inc. - Common Stock"
 GRAN,Grande Group Limited - Class A Ordinary Shares
 GRCE,"Grace Therapeutics, Inc. - Common Stock"
-GRDX,GridAI Technologies Corp.  - Common Stock
+GRDX,GridAI Power Corp. - Common Stock
 GRFS,"Grifols, S.A. - American Depositary Shares"
 GRI,"GRI Bio, Inc. - Common Stock"
 GRID,First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund
@@ -2229,6 +2234,7 @@ GTX,Garrett Motion Inc. - Common Stock
 GUAC,Berto Acquisition Corp. II - Ordinary Shares
 GUACU,Berto Acquisition Corp. II - Units
 GUACW,Berto Acquisition Corp. II - Warrants
+GUER,"Guerrilla RF, Inc. - Common Stock"
 GURE,"Gulf Resources, Inc. - Common Stock"
 GUSE,Goldman Sachs Enhanced U.S. Equity ETF
 GUTS,"Fractyl Health, Inc. - Common Stock"
@@ -2279,9 +2285,9 @@ HCM,HUTCHMED (China) Limited - American Depositary Shares
 HCMA,HCM III Acquisition Corp. - Class A Ordinary Share
 HCMAU,HCM III Acquisition Corp. - Units
 HCMAW,HCM III Acquisition Corp. - Warrants
+HCOP,Hartford Hybrid and Credit Opportunities ETF
 HCOW,Amplify COWS Covered Call ETF
 HCSG,"Healthcare Services Group, Inc. - Common Stock"
-HCTI,"Healthcare Triangle, Inc. - Common Stock"
 HCWB,HCW Biologics Inc. - Common Stock
 HDL,SUPER HI INTERNATIONAL HOLDING LTD. - American Depositary Shares
 HDRN,"Hadron Energy, Inc. - Common Stock"
@@ -2299,7 +2305,6 @@ HERO,Global X Video Games & Esports ETF
 HERZ,"Herzfeld Credit Income Fund, Inc.  - Closed End Fund"
 HFBL,"Home Federal Bancorp, Inc. of Louisiana - Common Stock"
 HFFG,HF Foods Group Inc. - Common Stock
-HFSP,TradersAI Large Cap Equity & Cash ETF
 HFWA,Heritage Financial Corporation - Common Stock
 HGBL,Heritage Global Inc. - Common Stock
 HHS,"Harte Hanks, Inc. - Common Stock"
@@ -2321,6 +2326,7 @@ HLIT,Harmonic Inc. - Common Stock
 HLMN,Hillman Solutions Corp. - Common Stock
 HLNE,Hamilton Lane Incorporated - Class A Common Stock
 HLP,Hongli Group Inc. - Class A Ordinary Shares
+HLT,Hilton Worldwide Holdings Inc. - Common Stock
 HLTH,Tema Healthcare AI ETF
 HLXC,Helix Acquisition Corp. III - Class A Ordinary Shares
 HMH,HMH Holding Inc. - Common Stock
@@ -2331,7 +2337,6 @@ HNNA,"Hennessy Advisors, Inc. - Common Stock"
 HNRG,Hallador Energy Company - Common Stock
 HNST,"The Honest Company, Inc. - Common Stock"
 HNVR,"Hanover Bancorp, Inc. - Common Stock"
-HODO,House of Doge Inc. - Common Stock
 HODU,Direxion Daily HOOD Bull 2X ETF
 HOFT,Hooker Furnishings Corporation - Common Stock
 HOLO,MicroCloud Hologram Inc. - Ordinary Shares
@@ -2376,6 +2381,7 @@ HTHT,H World Group Limited - American Depositary Shares
 HTLD,"Heartland Express, Inc. - Common Stock"
 HTLM,HomesToLife Ltd - Ordinary Shares
 HTO,H2O America  - Common Stock
+HTOEU,H2O America  - Equity Units
 HTOO,Fusion Fuel Green PLC - Ordinary Shares
 HTZ,"Hertz Global Holdings, Inc - Common Stock"
 HTZWW,"Hertz Global Holdings, Inc - Warrant"
@@ -2556,15 +2562,15 @@ INDH,WisdomTree India Hedged Equity Fund
 INDI,"indie Semiconductor, Inc. - Class A Common Stock"
 INDP,"Indaptus Therapeutics, Inc. - Common Stock"
 INDQ,Pacer ActiveAlpha India Quality ETF
-INDV,"Indivior Pharmaceuticals, Inc.  - Common Stock"
 INDY,iShares India 50 ETF
 INEO,INNEOVA Holdings Limited - Class A Ordinary Shares
 INGN,"Inogen, Inc - Common Stock"
 INHD,Inno Holdings Inc. - Common Stock
 INIO,INNIO N.V. - Ordinary Shares
+INJC,Canary Staked INJ ETF
+INK,AB Equity Premium Income ETF
 INKT,"MiNK Therapeutics, Inc. - Common Stock"
 INLF,INLIF LIMITED - Class A Ordinary shares
-INM,InMed Pharmaceuticals Inc. - Common Shares
 INMB,INmune Bio Inc. - Common stock
 INMD,InMode Ltd.  - Ordinary Shares
 INNV,InnovAge Holding Corp. - Common Stock
@@ -2599,9 +2605,6 @@ IOVA,"Iovance Biotherapeutics, Inc. - Common Stock"
 IOYY,GraniteShares YieldBOOST IONQ ETF
 IPAR,"Interparfums, Inc. - Common Stock"
 IPDN,"Professional Diversity Network, Inc. - Common Stock"
-IPFX,Inflection Point Acquisition Corp. VI - Class A Ordinary Shares
-IPFXU,Inflection Point Acquisition Corp. VI - Units
-IPFXW,Inflection Point Acquisition Corp. VI - Warrant
 IPGP,IPG Photonics Corporation - Common Stock
 IPHA,Innate Pharma S.A. - American Depositary Shares
 IPHX,Inflection Point Acquisition Corp. VIII - Class A Ordinary Shares
@@ -2625,6 +2628,7 @@ IQGR,Astoria International Quality Growth Kings ETF
 IQMX,IQM Quantum Computers Oyj - American Depositary Shares
 IQMXW,IQM Quantum Computers Oyj - Warrants to purchase American Depositary Shares
 IQQ,iShares Nasdaq 100 ETF
+IQQI,IncomeQ Nasdaq-100 Premium Income ETF
 IQQQ,ProShares Nasdaq-100 High Income ETF
 IQST,iQSTEL Inc. - Common Stock
 IRD,"Opus Genetics, Inc. - Common Stock"
@@ -2643,6 +2647,7 @@ IRWD,"Ironwood Pharmaceuticals, Inc. - Class A Common Stock"
 ISBA,Isabella Bank Corporation - Common stock
 ISHG,iShares 1-3 Year International Treasury Bond ETF
 ISHP,First Trust S-Network E-Commerce ETF
+ISMH,xETFs International Semiconductor ETF
 ISNR,Snow Rothschild Acquisition Corp. - Class A Ordinary Shares
 ISNRU,Snow Rothschild Acquisition Corp. - Units
 ISNRW,Snow Rothschild Acquisition Corp. - Warrants
@@ -2686,7 +2691,7 @@ JANX,"Janux Therapeutics, Inc. - Common Stock"
 JAPN,Horizon Kinetics Japan Owner Operator ETF
 JATT,JATT II Acquisition Corp - Ordinary Shares
 JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares
-JBDI,JBDI Holdings Limited - Ordinary Shares
+JBDI,JBDI Holdings Limited - Class A Ordinary Shares
 JBHT,"J.B. Hunt Transport Services, Inc. - Common Stock"
 JBIO,"Jade Biosciences, Inc. - Common Stock"
 JBLU,JetBlue Airways Corporation - Common Stock
@@ -2746,7 +2751,6 @@ KALU,Kaiser Aluminum Corporation - Common Stock
 KARD,"Kardigan, Inc. - Common Stock"
 KARO,Karooooo Ltd. - Ordinary shares
 KAT,Scharf ETF
-KAZR,Skyline Builders Group Holding Limited - Class A Ordinary Shares
 KBON,Karbon Capital Partners Corp. - Class A Ordinary Shares
 KBONU,Karbon Capital Partners Corp. - Units
 KBONW,Karbon Capital Partners Corp. - Warrant
@@ -2802,12 +2806,8 @@ KOD,Kodiak Sciences Inc - Common Stock
 KOID,KraneShares Global Humanoid Robotics and Physical AI Index ETF
 KOPN,Kopin Corporation - Common Stock
 KOSS,Koss Corporation - Common Stock
-KOYN,CSLM Digital Asset Acquisition Corp III - Class A Ordinary Shares
-KOYNU,CSLM Digital Asset Acquisition Corp III - Units
-KOYNW,CSLM Digital Asset Acquisition Corp III - Warrants
 KPLT,"Katapult Holdings, Inc. - Common Stock"
 KPRX,"Kiora Pharmaceuticals, Inc.  - Common Stock"
-KPTI,Karyopharm Therapeutics Inc. - Common Stock
 KQQQ,Kurv Technology Titans Select ETF
 KRAQ,KRAKacquisition Corp - Class A Ordinary Shares
 KRAQU,KRAKacquisition Corp - Unit
@@ -2854,7 +2854,7 @@ LAND,Gladstone Land Corporation - Common Stock
 LANDO,Gladstone Land Corporation - 6.00% Series B Cumulative Redeemable Preferred Stock
 LANDP,Gladstone Land Corporation - 6.00% Series C Cumulative Redeemable Preferred Stock
 LARK,Landmark Bancorp Inc. - Common Stock
-LASE,Laser Photonics Corporation - Common Stock
+LASE,LASE Corp. - Common Stock
 LASR,"nLIGHT, Inc. - Common Stock"
 LATA,Galata Acquisition Corp. II - Class A Ordinary Shares
 LATAU,Galata Acquisition Corp. II - Units
@@ -2881,7 +2881,9 @@ LDRX,SGI Enhanced Market Leaders ETF
 LDSF,First Trust Low Duration Strategic Focus ETF
 LE,"Lands' End, Inc. - Common Stock"
 LECO,"Lincoln Electric Holdings, Inc. - Common Shares"
+LEDR,Leader's Advantage Acquisition Corp. - Class A Ordinary Shares
 LEDRU,Leader's Advantage Acquisition Corp. - Units
+LEDRW,Leader's Advantage Acquisition Corp. - Warrants
 LEDS,SemiLEDS Corporation - Common Stock
 LEE,"Lee Enterprises, Incorporated - Common Stock"
 LEGH,Legacy Housing Corporation - Common Stock
@@ -2971,7 +2973,9 @@ LOT,Lotus Technology Inc. - American Depositary Shares
 LOTI,Liberty One Tactical Income ETF
 LOTWW,Lotus Technology Inc. - Warrants
 LOVE,The Lovesac Company - Common Stock
+LOVI,Live Oak Acquisition Corp. VI - Class A Ordinary Shares
 LOVIU,Live Oak Acquisition Corp. VI - Units
+LOVIW,Live Oak Acquisition Corp. VI - Warrants
 LPAA,Launch One Acquisition Corp. - Class A Ordinary Shares
 LPAAU,Launch One Acquisition Corp. - Unit
 LPAAW,Launch One Acquisition Corp. - Warrant
@@ -2984,7 +2988,6 @@ LPCVU,Launchpad Cadenza Acquisition Corp I - Unit
 LPCVW,Launchpad Cadenza Acquisition Corp I - Warrant
 LPLA,LPL Financial Holdings Inc. - Common Stock
 LPTH,"LightPath Technologies, Inc. - Class A Common Stock"
-LQ,Simplify Tax Aware Alternatives ETF
 LQDA,Liquidia Corporation - Common Stock
 LQDT,"Liquidity Services, Inc. - Common Stock"
 LRCX,Lam Research Corporation - Common Stock
@@ -3036,9 +3039,6 @@ LZ,"LegalZoom.com, Inc. - Common Stock"
 LZMH,LZ Technology Holdings Limited - Class B Ordinary Shares
 MAAS,Maase Inc. - Class A Ordinary Shares
 MAAY,GraniteShares YieldBOOST MARA ETF
-MACI,Melar Acquisition Corp. I - Class A Ordinary Shares
-MACIU,Melar Acquisition Corp. I - Unit
-MACIW,Melar Acquisition Corp. I - Warrant
 MAGH,Magnitude International Ltd - Ordinary Shares
 MAKO,Mako Mining Corp - Common Stock
 MAMA,"Mama's Creations, Inc. - Common Stock"
@@ -3093,7 +3093,6 @@ MCHS,Matthews China Innovators Active ETF
 MCHX,"Marchex, Inc. - Class B Common Stock"
 MCRB,"Seres Therapeutics, Inc. - Common Stock"
 MCRI,"Monarch Casino & Resort, Inc. - Common Stock"
-MCTA,Charming Medical Limited - Class A Ordinary Shares
 MDAI,"Spectral AI, Inc. - Class A Common Stock"
 MDAIW,"Spectral AI, Inc. - Warrants"
 MDB,"MongoDB, Inc. - Class A Common Stock"
@@ -3109,6 +3108,7 @@ MDRR,"Medalist Diversified, Inc. - Common Stock"
 MDWD,MediWound Ltd. - Ordinary Shares
 MDXG,"MiMedx Group, Inc - Common Stock"
 MDXH,MDxHealth SA - Ordinary Shares
+MEA,GraniteShares Autocallable META ETF
 MEDP,"Medpace Holdings, Inc. - Common Stock"
 MEDS,"DataMeds AI, Inc. - Common Stock"
 MEDX,Horizon Kinetics Medical ETF
@@ -3118,7 +3118,6 @@ MEMA,Man Active Emerging Markets Alternative ETF
 MEMS,Matthews Emerging Markets Discovery Active ETF
 MENS,Jyong Biotech Ltd. - Ordinary shares
 MEOH,Methanex Corporation - Common Stock
-MERC,Mercer International Inc. - Common Stock
 MESH,Meshflow Acquisition Corp. - Class A Ordinary Shares
 MESHU,Meshflow Acquisition Corp. - Units
 MESHW,Meshflow Acquisition Corp. - Warrants
@@ -3151,7 +3150,6 @@ MGN,Megan Holdings Limited - Class A Ordinary Shares
 MGNI,"Magnite, Inc. - Common Stock"
 MGNX,"MacroGenics, Inc. - Common Stock"
 MGOL,Leverage Shares MANGOS ETF
-MGPI,"MGP Ingredients, Inc. - Common Stock"
 MGRC,McGrath RentCorp - Common Stock
 MGRT,Mega Fortune Company Limited - Ordinary Shares
 MGRX,"Mangoceuticals, Inc. - Common Stock"
@@ -3185,8 +3183,6 @@ MLAB,"Mesa Laboratories, Inc. - Common Stock"
 MLCI,Mount Logan Capital Inc. - Common Stock
 MLCIL,Mount Logan Capital Inc. - 8.00% Notes Due 2031
 MLCO,Melco Resorts & Entertainment Limited - American Depositary Shares 
-MLEC,Moolec Science SA - Ordinary Shares
-MLECW,Moolec Science SA - Warrant
 MLGO,"MicroAlgo, Inc. - Ordinary Shares"
 MLKN,"MillerKnoll, Inc. - Common Stock"
 MLTX,MoonLake Immunotherapeutics - Class A Ordinary Shares
@@ -3283,6 +3279,7 @@ MTEN,Mingteng International Corporation Inc. - Class A Ordinary Shares
 MTEX,"Mannatech, Incorporated - Common Stock"
 MTGG,MayTech Global Growth ETF
 MTLS,Materialise NV - American Depositary Shares
+MTRI,"Mentari Therapeutics, Inc. - Common Stock"
 MTRX,Matrix Service Company - Common Stock
 MTSI,"MACOM Technology Solutions Holdings, Inc. - Common Stock"
 MTVA,MetaVia Inc.  - Common Stock
@@ -3352,6 +3349,7 @@ NAMS,NewAmsterdam Pharma Company N.V. - Ordinary Shares
 NAMSW,NewAmsterdam Pharma Company N.V. - Warrant
 NANO,Forge Nano Holdings Inc. - Common stock
 NANOW,Forge Nano Holdings Inc. - Warrants
+NARA,"Narragansett Bancorp, Inc. - Common Stock"
 NATO,Themes Transatlantic Defense ETF
 NATR,"Nature's Sunshine Products, Inc. - Common Stock"
 NAUT,"Nautilus Biotechnology, Inc. - Common Stock"
@@ -3502,6 +3500,7 @@ NSYS,Nortech Systems Incorporated - Common Stock
 NTAL,GraniteShares 2x Long NTAP Daily ETF
 NTAP,"NetApp, Inc. - Common Stock"
 NTCL,NETCLASS TECHNOLOGY INC - Class A Ordinary Shares
+NTCR,Nuveen Technology & Infrastructure Credit ETF
 NTCT,"NetScout Systems, Inc. - Common Stock"
 NTES,"NetEase, Inc. - American Depositary Shares, each representing 5 ordinary shares"
 NTGR,"NETGEAR, Inc. - Common Stock"
@@ -3550,7 +3549,6 @@ NVYY,GraniteShares YieldBOOST NVDA ETF
 NWBI,"Northwest Bancshares, Inc. - Common Stock"
 NWCL,newcleo plc - Ordinary Shares
 NWCLW,newcleo plc - Warrants
-NWE,"NorthWestern Energy Group, Inc.  - Common Stock"
 NWFL,Norwood Financial Corp. - Common Stock
 NWGL,CL Workshop Group Limited - American Depositary Shares
 NWL,Newell Brands Inc. - Common Stock
@@ -3573,7 +3571,6 @@ NXTC,"NextCure, Inc. - Common Stock"
 NXTG,First Trust Indxx NextG ETF
 NXTS,Nexentis Technologies Inc. - Common Stock
 NXTT,Next Technology Holding Inc. - Ordinary Shares
-NXXT,"NextNRG, Inc. - Common Stock"
 NYAX,Nayax Ltd. - Ordinary Shares
 NYXH,Nyxoah SA - Ordinary Shares
 NZAC,State Street SPDR MSCI ACWI Climate Paris Aligned ETF
@@ -3588,6 +3585,7 @@ OBAWU,Oxley Bridge Acquisition Limited - Unit
 OBAWW,Oxley Bridge Acquisition Limited - Warrants
 OBIL,US Treasury 12 Month Bill ETF
 OBIO,"Orchestra BioMed Holdings, Inc. - Ordinary Shares"
+OBMT,"Opportunity Bancorp, Inc. - Common Stock"
 OBT,"Orange County Bancorp, Inc. - Common Stock"
 OBTC,Osprey Bitcoin Trust
 OBX,"Obsidian Therapeutics, Inc. - Common Stock"
@@ -3639,7 +3637,7 @@ OKYO,OKYO Pharma Limited - Ordinary Shares
 OLB,"The OLB Group, Inc. - Common Stock"
 OLED,Universal Display Corporation - Common Stock
 OLLI,"Ollie's Bargain Outlet Holdings, Inc. - Common Stock"
-OLMA,"Olema Pharmaceuticals, Inc. - Common Stock"
+OLMA,"Olema Oncology, Inc. - Common Stock"
 OLOX,Olenox Industries Inc. - Common Stock
 OM,"Outset Medical, Inc. - Common Stock"
 OMAB,Grupo Aeroportuario del Centro Norte S.A.B. de C.V. - American Depositary Shares each representing 8 Series B shares
@@ -3674,9 +3672,7 @@ OPAL,OPAL Fuels Inc. - Class A Common Stock
 OPBK,OP Bancorp - Common Stock
 OPCH,"Option Care Health, Inc. - Common Stock"
 OPEN,Opendoor Technologies Inc  - Common Stock
-OPENL,"Opendoor Technologies Inc  - Series A Warrants, each whole warrant exercisable to purchase one share of Common Stock at an exercise price of $13.00 per warrant"
-OPENW,"Opendoor Technologies Inc  - Series K Warrants, each whole warrant exercisable to purchase one share of Common Stock at an exercise price of $9.00 per warrant"
-OPENZ,"Opendoor Technologies Inc  - Series Z Warrants, each whole warrant exercisable to purchase one share of Common Stock at an exercise price of $17.00 per warrant"
+OPHI,OptiPhi Computing Ltd. - Ordinary Shares
 OPI,Office Properties Income Trust - Common shares of beneficial interest
 OPK,"Opko Health, Inc. - Common Stock"
 OPNW,"OpenWorld, Inc. - Common Stock"
@@ -3775,7 +3771,6 @@ PANW,"Palo Alto Networks, Inc. - Common Stock"
 PARA,"Parabolic Technologies, Inc. - Class A Common Stock"
 PARAW,"Parabolic Technologies, Inc. - Warrant"
 PARK,"Park Dental Partners, Inc. - Common Stock"
-PASG,"Passage Bio, Inc. - Common Stock"
 PASW,"Ping An Biomedical Co., Ltd. - Class A Ordinary Shares"
 PATK,"Patrick Industries, Inc. - Common Stock"
 PATN,Pacer Nasdaq International Patent Leaders ETF
@@ -3794,7 +3789,6 @@ PBCS,Portfolio Building Block World Consumer Staples ETF
 PBEU,Portfolio Building Block European Banks Index ETF
 PBFS,"Pioneer Bancorp, Inc. - Common Stock"
 PBHC,"Pathfinder Bancorp, Inc. - Common Stock"
-PBK,PowerBank Corporation - Common Stock
 PBLS,"Parabilis Medicines, Inc. - Common Stock"
 PBM,Psyence Biomedical Ltd. - Common Shares
 PBMWW,Psyence Biomedical Ltd. - Warrant
@@ -3811,10 +3805,10 @@ PCAPU,ProCap Acquisition Corp - Unit
 PCAPW,ProCap Acquisition Corp - Warrant
 PCAR,PACCAR Inc. - Common Stock
 PCB,PCB Bancorp - Common Stock
+PCHX,State Street SPDR Nasdaq MyPaycheck ETF
 PCLA,PicoCELA Inc. - American Depositary Shares
 PCMM,BondBloxx Private Credit CLO ETF
 PCPI,PIMCO Inflation PLUS Active Exchange-Traded Fund
-PCRX,"Pacira BioSciences, Inc. - Common Stock"
 PCSA,"Processa Pharmaceuticals, Inc. - Common Stock"
 PCT,"PureCycle Technologies, Inc. - Common stock"
 PCTTU,"PureCycle Technologies, Inc. - Unit"
@@ -3889,6 +3883,7 @@ PIE,Invesco Dorsey Wright Emerging Markets Momentum ETF
 PIII,P3 Health Partners Inc. - Class A Common Stock
 PIIIW,P3 Health Partners Inc. - Warrant
 PIO,Invesco Global Water ETF
+PIVT,VanEck Pivotal Trends ETF
 PIZ,Invesco Dorsey Wright Developed Markets Momentum ETF
 PKBK,"Parke Bancorp, Inc. - Common Stock"
 PKOH,Park-Ohio Holdings Corp. - Common Stock
@@ -3899,7 +3894,6 @@ PLAY,"Dave & Buster's Entertainment, Inc. - Common Stock"
 PLBC,Plumas Bancorp - Common Stock
 PLBL,Polibeli Group Ltd - Class A Ordinary Shares
 PLBY,"Playboy, Inc. - Common Stock"
-PLCE,"Children's Place, Inc. (The) - Common Stock"
 PLCI,Pelican Acquisition II Corporation - Ordinary Shares
 PLCIR,Pelican Acquisition II Corporation - Right
 PLCIU,Pelican Acquisition II Corporation - Unit
@@ -3956,6 +3950,7 @@ PONOR,"Pono Capital Four, Inc. - Rights"
 PONOU,"Pono Capital Four, Inc. - Units"
 PONY,Pony AI Inc. - American Depositary Shares
 POOL,Pool Corporation - Common Stock
+POWB,PowerBank Corporation - Common Stock
 POWI,"Power Integrations, Inc. - Common Stock"
 POWL,"Powell Industries, Inc. - Common Stock"
 POWW,Outdoor Holding Company - Common Stock
@@ -4036,7 +4031,6 @@ PTF,Invesco Dorsey Wright Technology Momentum ETF
 PTGX,"Protagonist Therapeutics, Inc. - Common Stock"
 PTH,Invesco Dorsey Wright Healthcare Momentum ETF
 PTIR,GraniteShares 2x Long PLTR Daily ETF
-PTLE,PTL LTD - Class A Ordinary Shares
 PTLO,Portillo's Inc. - Class A Common Stock
 PTN,"Palatin Technologies, Inc. - Common Stock"
 PTNQ,Pacer Trendpilot 100 ETF
@@ -4143,7 +4137,7 @@ QSEAU,Quartzsea Acquisition Corporation - Units
 QSI,Quantum-Si Incorporated - Class A Common Stock
 QSIX,Pacer Metaurus Nasdaq 100 Dividend Multiplier 600 ETF
 QSML,WisdomTree U.S. SmallCap Quality Growth Fund
-QTEC,First Trust NASDAQ-100-Technology Sector Index Fund
+QTEC,First Trust NASDAQ-100- Technology Index Fund
 QTEX,QTREX Quantum Ltd. - Ordinary Shares
 QTI,"QT Imaging Holdings, Inc. - Common Stock"
 QTOP,iShares Nasdaq Top 30 Stocks ETF
@@ -4154,6 +4148,7 @@ QTUM,Defiance Quantum ETF
 QUBT,Quantum Computing Inc. - Common Stock
 QUCY,Quantum Cyber N.V. - Ordinary Shares
 QUIK,QuickLogic Corporation - Common Stock
+QUIT,"Achieve Life Sciences, Inc.  - Common Shares"
 QUMS,Quantumsphere Acquisition Corp. - Ordinary Shares
 QUMSR,Quantumsphere Acquisition Corp. - Rights
 QUMSU,Quantumsphere Acquisition Corp. - Units
@@ -4190,7 +4185,6 @@ RBIL,F/m Ultrashort Treasury Inflation-Protected Security (TIPS) ETF
 RBKB,"Rhinebeck Bancorp, Inc. - Common Stock"
 RBNE,Robin Energy Ltd. - Common Stock
 RCAT,"Red Cat Holdings, Inc. - Common Stock"
-RCAX,Defiance Daily Target 2x Long RCAT ETF
 RCBC,River City Bank - Common stock
 RCEL,"Avita Medical, Inc. - Common Stock"
 RCGE,RockCreek Global Equality ETF
@@ -4219,7 +4213,6 @@ RDVY,First Trust Rising Dividend Achievers ETF
 RDWR,Radware Ltd. - Ordinary Shares
 RDZN,"Roadzen, Inc. - Ordinary Shares"
 RDZNW,"Roadzen, Inc. - Warrants"
-REAI,Intelligent Real Estate ETF
 REAL,"The RealReal, Inc. - Common Stock"
 REAX,Real REMAX Group Inc. - Common Stock
 REBN,"Reborn Coffee, Inc. - Common Stock"
@@ -4284,12 +4277,9 @@ RJET,Republic Airways Holdings Inc. - Common Stock
 RKDA,"Arcadia Biosciences, Inc. - Common Stock"
 RKLB,Rocket Lab Corporation - Common Stock
 RKLX,Defiance Daily Target 2X Long RKLB ETF
-RKLZ,Defiance Daily Target 2x Short RKLB ETF
-RKNG,Defiance Retail Kings ETF
 RKTO,Rocket One Inc. - Common Stock
 RLAY,"Relay Therapeutics, Inc. - Common Stock"
 RLMD,"Relmada Therapeutics, Inc. - Common Stock"
-RLYB,Rallybio Corporation - Common Stock
 RMBI,"Richmond Mutual Bancorporation, Inc. - Common Stock"
 RMBS,"Rambus, Inc. - Common Stock"
 RMCF,"Rocky Mountain Chocolate Factory, Inc. - Common Stock"
@@ -4302,6 +4292,7 @@ RMR,The RMR Group Inc. - Class A Common Stock
 RMSG,Real Messenger Corporation - Ordinary Shares
 RMSGW,Real Messenger Corporation - Warrants
 RMTI,"Rockwell Medical, Inc. - Common Stock"
+RMTX,"Remix Therapeutics, Inc. - Common Stock"
 RNA,"Atrium Therapeutics, Inc. - Common Stock"
 RNAC,"Cartesian Therapeutics, Inc. - Common Stock"
 RNAQ,Rainier Acquisition Corporation - Class A Ordinary Shares
@@ -4326,7 +4317,6 @@ ROCQ,JPMorgan Nasdaq Equity Premium Yield ETF
 ROCY,JPMorgan Equity Premium Yield ETF
 ROE,Astoria US Equal Weight Quality Kings ETF
 ROIV,Roivant Sciences Ltd. - Common Shares
-ROKU,"Roku, Inc. - Class A Common Stock"
 ROMA,Roma Green Finance Limited - Class A Ordinary Shares
 ROOT,"Root, Inc. - Common Stock"
 ROP,"Roper Technologies, Inc. - Common Stock"
@@ -4390,8 +4380,8 @@ SAAQU,Space Asset Acquisition Corp. - Units
 SAAQW,Space Asset Acquisition Corp. - Warrants
 SABR,Sabre Corporation - Common Stock
 SABS,"SAB Biotherapeutics, Inc. - Common Stock"
+SAEN,Genenta Science S.p.A. - American Depositary Shares
 SAFT,"Safety Insurance Group, Inc. - Common Stock"
-SAFX,"XCF Global, Inc. - Class A Common Stock"
 SAGT,SAGTEC GLOBAL LIMITED - Class A Ordinary shares
 SAIA,"Saia, Inc. - Common Stock"
 SAIC,Science Applications International Corporation - Common Stock
@@ -4432,7 +4422,6 @@ SCHL,Scholastic Corporation - Common Stock
 SCII,SC II Acquisition Corp. - Class A ordinary share
 SCIIR,SC II Acquisition Corp. - Rights
 SCIIU,SC II Acquisition Corp. - Units
-SCKT,"Socket Mobile, Inc. - Common Stock"
 SCLX,Scilex Holding Company - Common Stock
 SCLXW,Scilex Holding Company - Warrant
 SCNI,Scinai Immunotherapeutics Ltd. - American Depositary Shares
@@ -4441,7 +4430,10 @@ SCOR,"comScore, Inc. - Common Stock"
 SCPQ,Social Commerce Partners Corporation - Class A Ordinary Shares
 SCPQU,Social Commerce Partners Corporation - Unit
 SCPQW,Social Commerce Partners Corporation - Warrant
+SCQC,SPACCircle Acquisition Corp. - Class A Ordinary Shares
+SCQCR,SPACCircle Acquisition Corp. - Rights
 SCQCU,SPACCircle Acquisition Corp. - Units
+SCQCW,SPACCircle Acquisition Corp. - Warrants
 SCSC,"ScanSource, Inc. - Common Stock"
 SCTX,Scribe Therapeutics Inc. - Common Stock
 SCWO,374Water Inc. - common stock
@@ -4450,6 +4442,7 @@ SCZ,iShares MSCI EAFE Small-Cap ETF
 SCZM,Santacruz Silver Mining Ltd. - Common Shares
 SDA,SunCar Technology Group Inc. - Ordinary Shares
 SDAWW,SunCar Technology Group Inc. - Warrant
+SDC,KICK Space Data Center & Infrastructure Index ETF
 SDG,iShares MSCI Global Sustainable Development Goals ETF
 SDGR,"Schrodinger, Inc. - Common Stock"
 SDHI,Siddhi Acquisition Corp - Class A Common stock
@@ -4495,7 +4488,7 @@ SGA,"Saga Communications, Inc. - Class A Common Stock"
 SGC,"Superior Group of Companies, Inc. - Common Stock"
 SGHT,"Sight Sciences, Inc. - Common Stock"
 SGLD,Scorpio Gold Corporation - Common Stock
-SGLY,Singularity Future Technology Ltd. - Common Stock
+SGLY,Compower Ltd. - Common Stock
 SGML,Sigma Lithium Corporation - common shares
 SGMT,Sagimet Biosciences Inc. - Series A Common Stock
 SGP,"SpyGlass Pharma, Inc. - Common Stock"
@@ -4506,8 +4499,6 @@ SHAZ,"SharonAI Holdings, Inc. - Class A Common Stock"
 SHBI,"Shore Bancshares, Inc. - Common Stock"
 SHC,Sotera Health Company - Common Stock
 SHEN,Shenandoah Telecommunications Co - Common Stock
-SHFS,"SHF Holdings, Inc. - Class A Common Stock"
-SHFSW,"SHF Holdings, Inc. - Warrants"
 SHIM,Shimmick Corporation - Common Stock
 SHIP,Seanergy Maritime Holdings Corp. - Common Stock
 SHLS,"Shoals Technologies Group, Inc. - Class A Common Stock"
@@ -4712,7 +4703,6 @@ SSNC,"SS&C Technologies Holdings, Inc. - Common Stock"
 SSP,E.W. Scripps Company (The) - Class A Common Stock
 SSRM,SSR Mining Inc. - Common Stock
 SSS,CYBER HORNET S&P 500 and Solana 75/25 Strategy ETF
-SSTI,"SoundThinking, Inc. - Common Stock"
 SSYS,"Stratasys, Ltd. - Common Stock"
 STAA,STAAR Surgical Company - Common Stock
 STAK,STAK Inc. - Class A Ordinary Shares
@@ -4729,7 +4719,6 @@ STKH,Steakholder Foods Ltd. - American Depositary Shares
 STKS,"The ONE Group Hospitality, Inc. - Common Stock"
 STLD,"Steel Dynamics, Inc. - Common Stock"
 STLN,"Starling Oncology, Inc. - Common Stock"
-STLNW,"Starling Oncology, Inc. - Warrant"
 STNC,Hennessy Sustainable ETF
 STNE,StoneCo Ltd. - Class A Common Share
 STOK,"Stoke Therapeutics, Inc. - Common Stock"
@@ -4755,7 +4744,7 @@ SUMAR,SUMA Acquisition Corporation - Rights
 SUMAU,SUMA Acquisition Corporation - Units
 SUNE,"SUNation Energy, Inc. - Common Stock"
 SUNS,"Sunrise Realty Trust, Inc. - Common Stock"
-SUPN,"Supernus Pharmaceuticals, Inc. - Common Stock"
+SUPN,"Supernus, Inc. - Common Stock"
 SUPP,TCW Transform Supply Chain ETF
 SUPX,SuperX AI Technology Limited - Ordinary Shares
 SURG,"SurgePays, Inc. - Common Stock"
@@ -4781,10 +4770,8 @@ SVRE,SaverOne 2014 Ltd. - American Depositary Shares
 SVREW,SaverOne 2014 Ltd. - Warrant
 SVRN,"SVRN, Inc. - Common Stock"
 SWAG,"Stran & Company, Inc. - Common Stock"
-SWAGW,"Stran & Company, Inc. - Warrant"
 SWBI,"Smith & Wesson Brands, Inc. - Common Stock"
 SWIM,"Latham Group, Inc. - Common Stock"
-SWKHL,SWK Holdings Corporation - 9.00% Senior Notes due 2027
 SWKS,"Skyworks Solutions, Inc. - Common Stock"
 SWMR,"Swarmer, Inc - common stock"
 SWP,SWP Growth & Income ETF
@@ -5127,7 +5114,6 @@ ULBI,Ultralife Corporation - Common Stock
 ULCC,"Frontier Group Holdings, Inc. - Common Stock"
 ULH,"Universal Logistics Holdings, Inc. - Common Stock"
 ULTA,"Ulta Beauty, Inc. - Common Stock"
-ULTI,REX IncomeMax Option Strategy ETF
 ULVM,VictoryShares US Value Momentum ETF
 UMBF,UMB Financial Corporation - Common Stock
 UMBFO,"UMB Financial Corporation - Depositary Shares Each Representing a 1/400th Interest in a Share of 7.750% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series B"
@@ -5210,7 +5196,6 @@ VBCJ,Vanguard Target Maturity 2036 Corporate Bond ETF
 VBIL,Vanguard 0-3 Month Treasury Bill ETF
 VBIO,"Valion Bio, Inc. - Common stock"
 VBNB,VanEck BNB ETF
-VBNK,VersaBank - Common Shares
 VC,Visteon Corporation - Common Stock
 VCEL,Vericel Corporation - Common Stock
 VCIG,VCI Global Limited - Ordinary Share
@@ -5233,6 +5218,7 @@ VERA,"Vera Therapeutics, Inc. - Class A Common Stock"
 VERI,"Veritone, Inc. - Common Stock"
 VERU,Veru Inc. - Common Stock
 VERX,"Vertex, Inc. - Class A Common Stock"
+VESI,"Vesicor Therapeutics Holdings, Inc. - Class A Ordinary Shares"
 VFF,"Village Farms International, Inc. - Common Shares"
 VFLO,VictoryShares Free Cash Flow ETF
 VFS,VinFast Auto Ltd. - Ordinary Shares
@@ -5305,6 +5291,7 @@ VRIG,Invesco Variable Rate Investment Grade ETF
 VRM,"Vroom, Inc. - Common Stock"
 VRNS,"Varonis Systems, Inc. - Common Stock"
 VRRM,Verra Mobility Corporation - Class A Common Stock
+VRSA,Versa Bancorp - Common Stock
 VRSK,"Verisk Analytics, Inc. - Common Stock"
 VRSN,"VeriSign, Inc. - Common Stock"
 VRTL,GraniteShares 2x Long VRT Daily ETF
@@ -5334,7 +5321,6 @@ VTWG,Vanguard Russell 2000 Growth ETF
 VTWO,Vanguard Russell 2000 ETF
 VTWV,Vanguard Russell 2000 Value ETF
 VUZI,Vuzix Corporation  - Common Stock
-VVOS,"Vivos Therapeutics, Inc. - Common Stock"
 VWAV,"VisionWave Holdings, Inc. - Common Stock"
 VWAVW,"VisionWave Holdings, Inc. - Warrant"
 VWOB,Vanguard Emerging Markets Government Bond ETF
@@ -5377,7 +5363,7 @@ WETO,Wetour Robotics Limited - Ordinary Shares
 WEYS,"Weyco Group, Inc. - Common Stock"
 WFCF,"Where Food Comes From, Inc. - Common Stock"
 WFF,WF Holding Limited - Ordinary Shares
-WFRD,Weatherford International plc - Ordinary shares
+WFRD,Weatherford International Corp - Common Stock
 WGMI,CoinShares Bitcoin Mining and Digital Power ETF
 WGS,GeneDx Holdings Corp. - Class A Common Stock
 WHF,"WhiteHorse Finance, Inc. - Closed End Fund"
@@ -5451,6 +5437,7 @@ WVE,"Wave Life Sciences, Inc. - Common Stock"
 WVVI,"Willamette Valley Vineyards, Inc. - Common Stock"
 WVVIP,"Willamette Valley Vineyards, Inc. - Series A Redeemable Preferred Stock"
 WW,"WW International, Inc.  - Common Stock"
+WWB,Windward Bio Group AG - Common shares
 WWD,"Woodward, Inc. - Common Stock"
 WXM,WF International Limited - Ordinary Shares
 WYFI,"WhiteFiber, Inc. - Ordinary Shares"
@@ -5482,6 +5469,7 @@ XERS,"Xeris Biopharma Holdings, Inc. - Common Stock"
 XEY,GraniteShares YieldBOOST Ether ETF
 XFOR,"X4 Pharmaceuticals, Inc. - Common Stock"
 XGN,Exagen Inc. - Common Stock
+XGPU,"Reliance Global Group, Inc. - Common Stock"
 XHG,XChange TEC.INC - American Depositary Shares
 XHLD,"TEN Holdings, Inc. - Common Stock"
 XIII,Churchill Capital Corp XIII - Class A Ordinary Shares
@@ -5519,9 +5507,9 @@ XSLLW,Xsolla SPAC 1 - Warrants
 XSPC,VegaShares Space & AI ETF
 XSPI,NEOS Boosted S&P 500 High Income ETF
 XT,iShares Future Exponential Technologies ETF
-XTER,Karman Line Acquisition Corp. - Class A Ordinary Shares
-XTERU,Karman Line Acquisition Corp. - Units
-XTERW,Karman Line Acquisition Corp. - Warrants
+XTER,Xterax Corporation II - Class A Ordinary Shares
+XTERU,Xterax Corporation II - Units
+XTERW,Xterax Corporation II - Warrants
 XTIA,"XTI Aerospace, Inc. Common Stock  - Common Stock"
 XTLB,XTL Biopharmaceuticals Ltd. - American Depositary Shares
 XUSM,MarketDesk International Momentum ETF
@@ -5610,10 +5598,11 @@ ZUMZ,Zumiez Inc. - Common Stock
 ZURA,Zura Bio Limited - Class A Ordinary shares
 ZVRA,"Zevra Therapeutics, Inc.  - Common Stock"
 ZVZZT,NASDAQ TEST STOCK
-ZWZZT,NASDAQ TEST STOCK
+ZWZZT,NASDAQ TEST STOCK Name cusip change
 ZXYZ.A,Nasdaq Symbology Test Common Stock
 ZXZZT,NASDAQ TEST STOCK
 ZYBT,Zhengye Biotechnology Holding Limited - Class A Ordinary Shares
 ZYME,Zymeworks Inc. - Common Stock
-File Creation Time: 1030202618:01,
+ZYN,PTL LTD - Class A Ordinary Shares
+File Creation Time: 1201202608:02,
 ,
