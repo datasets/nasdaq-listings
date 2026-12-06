@@ -41,6 +41,8 @@ jobs:
         pip install -r scripts/requirements.txt
         python scripts/process.py   
 
+    - uses: datasets/datapressr/.github/actions/data-gate@main
+
     - name: Push and Commit      
       env:
         CI_COMMIT_NAME: "Automated commit"
