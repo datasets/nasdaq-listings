@@ -155,23 +155,6 @@
               "color": "#111827"
             },
             "encoding": {
-              "y": {
-                "field": "Listing type",
-                "type": "nominal",
-                "sort": "-x",
-                "axis": {
-                  "title": null,
-                  "labelLimit": 320
-                }
-              },
-              "x": {
-                "field": "Securities",
-                "type": "quantitative",
-                "axis": {
-                  "title": "Securities listed",
-                  "format": ",d"
-                }
-              },
               "tooltip": [
                 {
                   "field": "Listing type",
@@ -193,15 +176,6 @@
               "color": "#111827"
             },
             "encoding": {
-              "y": {
-                "field": "Listing type",
-                "type": "nominal",
-                "sort": "-x"
-              },
-              "x": {
-                "field": "Securities",
-                "type": "quantitative"
-              },
               "text": {
                 "field": "Securities",
                 "type": "quantitative",
@@ -209,7 +183,29 @@
               }
             }
           }
-        ]
+        ],
+        "encoding": {
+          "y": {
+            "field": "Listing type",
+            "type": "nominal",
+            "sort": {
+              "field": "Securities",
+              "order": "descending"
+            },
+            "axis": {
+              "title": null,
+              "labelLimit": 320
+            }
+          },
+          "x": {
+            "field": "Securities",
+            "type": "quantitative",
+            "axis": {
+              "title": "Securities listed",
+              "format": ",d"
+            }
+          }
+        }
       }
     }
   ]
