@@ -1,8 +1,12 @@
 {
-  "upkeep": {"mode": "living", "refresh": "monthly", "workflow": ".github/workflows/actions.yml"},
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/actions.yml"
+  },
   "name": "nasdaq-listings",
   "title": "Nasdaq Listings",
-  "description": "List of companies currently listed on the NASDAQ stock exchange, including ticker symbol, security name, market category, financial status, ETF flag, and related metadata. Data is sourced from NASDAQ's official symbol directory and updated monthly.",
+  "description": "About 5,600 securities are listed on Nasdaq, and almost a quarter of them are exchange-traded funds. The full Nasdaq symbol directory: ticker, company and security name, market tier, ETF flag and whether the issuer meets listing standards, refreshed monthly.",
   "licenses": [
     {
       "name": "ODC-PDDL-1.0",
@@ -71,8 +75,12 @@
             "description": "Whether the security is a NASDAQ test listing (Y = test issue, N = normal listing).",
             "name": "Test Issue",
             "type": "boolean",
-            "trueValues": ["Y"],
-            "falseValues": ["N"]
+            "trueValues": [
+              "Y"
+            ],
+            "falseValues": [
+              "N"
+            ]
           },
           {
             "description": "Financial status code indicating delinquency or deficiency. N = Normal; other codes indicate various deficiency categories as defined by NASDAQ.",
@@ -88,19 +96,121 @@
             "description": "Whether the security is an Exchange-Traded Fund (Y = ETF, N = not an ETF).",
             "name": "ETF",
             "type": "boolean",
-            "trueValues": ["Y"],
-            "falseValues": ["N"]
+            "trueValues": [
+              "Y"
+            ],
+            "falseValues": [
+              "N"
+            ]
           },
           {
             "description": "Whether the security is a NextShares exchange-traded managed fund (Y = NextShares, N = not a NextShares).",
             "name": "NextShares",
             "type": "boolean",
-            "trueValues": ["Y"],
-            "falseValues": ["N"]
+            "trueValues": [
+              "Y"
+            ],
+            "falseValues": [
+              "N"
+            ]
           }
         ]
       }
     }
   ],
-  "collection": "stock-market-data"
+  "collection": "stock-market-data",
+  "views": [
+    {
+      "name": "listings-by-type",
+      "title": "Almost a quarter of Nasdaq's listings are exchange-traded funds",
+      "resourceName": "nasdaq-listed-symbols",
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 220,
+        "transform": [
+          {
+            "filter": "datum['Test Issue'] == 'N'"
+          },
+          {
+            "calculate": "datum.ETF == 'Y' ? 'Exchange-traded funds' : datum['Market Category'] == 'Q' ? 'Global Select Market (largest companies)' : datum['Market Category'] == 'G' ? 'Global Market (mid-size companies)' : datum['Market Category'] == 'S' ? 'Capital Market (smaller companies)' : 'Other'",
+            "as": "Listing type"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "count",
+                "as": "Securities"
+              }
+            ],
+            "groupby": [
+              "Listing type"
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "Listing type",
+                "type": "nominal",
+                "sort": "-x",
+                "axis": {
+                  "title": null,
+                  "labelLimit": 320
+                }
+              },
+              "x": {
+                "field": "Securities",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Securities listed",
+                  "format": ",d"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "Listing type",
+                  "type": "nominal"
+                },
+                {
+                  "field": "Securities",
+                  "type": "quantitative",
+                  "format": ","
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "Listing type",
+                "type": "nominal",
+                "sort": "-x"
+              },
+              "x": {
+                "field": "Securities",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "Securities",
+                "type": "quantitative",
+                "format": ","
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
 }

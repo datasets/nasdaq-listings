@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/nasdaq-listings"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-List of companies in the NASDAQ exchanges.
+About 5,600 securities are listed on Nasdaq, and almost a quarter of them are exchange-traded funds. The full Nasdaq symbol directory: ticker, company and security name, market tier, ETF flag and whether the issuer meets listing standards, refreshed monthly.
 
 ## Data
 
