@@ -190,7 +190,8 @@
             "type": "nominal",
             "sort": {
               "field": "Securities",
-              "order": "descending"
+              "order": "descending",
+              "op": "max"
             },
             "axis": {
               "title": null,
