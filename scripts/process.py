@@ -4,7 +4,8 @@ import pandas as pd
 NASDAQ_URL = 'https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt'
 
 def transform_nasdaq_listed_symbol():
-    resp = requests.get(NASDAQ_URL)
+    resp = requests.get(NASDAQ_URL, headers={'User-Agent': 'DataHub (datahub.io)'}, timeout=60)
+    resp.raise_for_status()
 
     data = resp.text.split('\n')
     data = [row.split('|') for row in data]
@@ -13,6 +14,9 @@ def transform_nasdaq_listed_symbol():
     # Transform data
     df.columns = df.columns.str.replace('\r', '', regex=False)
     df = df.map(lambda x: x.replace('\r', '') if isinstance(x, str) else x)
+
+    # Drop the source's "File Creation Time" footer and the empty last line
+    df = df[df['Security Name'].notna() & ~df['Symbol'].str.startswith('File Creation Time')].copy()
 
     # Create nasdaq_listed.csv and nasdaq_listed_symbol.csv
     nasdaq_listed = df[['Symbol', 'Security Name']]

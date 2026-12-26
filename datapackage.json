@@ -48,7 +48,7 @@
       "mediatype": "text/csv",
       "name": "nasdaq-listed-symbols",
       "path": "data/nasdaq-listed-symbols.csv",
-      "description": "Full listing of NASDAQ securities with all available metadata. Company Name is derived by parsing the Security Name field. Includes NASDAQ test listings (Test Issue = Y). A 'File Creation Time' footer row from the source file appears at the end and should be ignored.",
+      "description": "Full listing of NASDAQ securities with all available metadata. Company Name is derived by parsing the Security Name field. Includes NASDAQ test listings (Test Issue = Y).",
       "schema": {
         "fields": [
           {

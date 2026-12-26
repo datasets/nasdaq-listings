@@ -13,7 +13,7 @@ Notes:
 
 * Company Name is a parsed field using the Security Name field (text before the first ' - ').
 * Test listings (Test Issue = Y) are **included** in the dataset and can be identified by the `Test Issue` field.
-* A "File Creation Time" footer row from the NASDAQ source file appears at the end of both CSVs and should be ignored when processing the data.
+* The ticker `NA` (Nano Labs) is a real symbol. Many tools read the text `NA` as "missing", so read the files as text.
 
 ## Preparation
 
