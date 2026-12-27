@@ -121,9 +121,158 @@
   "collection": "stock-market-data",
   "views": [
     {
+      "name": "listing-rules-by-tier",
+      "title": "Nearly one in five listings on Nasdaq's market for smaller companies has fallen foul of its rules",
+      "description": "Share of listings that Nasdaq flags for failing its listing standards, filing late or both, by market tier (Global Select, Global and Capital Market), December 2026. Exchange-traded funds are left out.",
+      "resources": [
+        "nasdaq-listed-symbols"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+        "width": "container",
+        "height": 190,
+        "transform": [
+          {
+            "filter": "datum['Test Issue'] == 'N' && datum.ETF != 'Y'"
+          },
+          {
+            "calculate": "datum['Market Category'] == 'Q' ? 'Largest companies' : datum['Market Category'] == 'G' ? 'Mid-size companies' : 'Smaller companies'",
+            "as": "Tier"
+          },
+          {
+            "calculate": "datum['Financial Status'] == 'N' ? 0 : 1",
+            "as": "f"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "mean",
+                "field": "f",
+                "as": "share"
+              },
+              {
+                "op": "sum",
+                "field": "f",
+                "as": "flagged"
+              },
+              {
+                "op": "count",
+                "as": "n"
+              }
+            ],
+            "groupby": [
+              "Tier"
+            ]
+          },
+          {
+            "calculate": "format(datum.share, datum.share < 0.1 ? '.1%' : '.0%')",
+            "as": "t"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "Tier",
+            "type": "nominal",
+            "sort": [
+              "Smaller companies",
+              "Mid-size companies",
+              "Largest companies"
+            ],
+            "axis": {
+              "title": null,
+              "labelFontSize": 13,
+              "labelLimit": 300
+            }
+          },
+          "x": {
+            "field": "share",
+            "type": "quantitative",
+            "axis": null,
+            "scale": {
+              "domain": [
+                0,
+                0.235
+              ]
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.Tier == 'Smaller companies'",
+                  "value": "#f97316"
+                },
+                "value": "#111827"
+              },
+              "tooltip": [
+                {
+                  "field": "Tier",
+                  "type": "nominal"
+                },
+                {
+                  "field": "flagged",
+                  "type": "quantitative",
+                  "title": "Flagged",
+                  "format": ","
+                },
+                {
+                  "field": "n",
+                  "type": "quantitative",
+                  "title": "Listings",
+                  "format": ","
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "text": {
+                "field": "t"
+              }
+            }
+          }
+        ],
+        "config": {
+          "view": {
+            "stroke": null
+          },
+          "axis": {
+            "labelFontSize": 12,
+            "titleFontSize": 12,
+            "titleFontWeight": "normal",
+            "labelColor": "#4b5563",
+            "titleColor": "#4b5563",
+            "gridColor": "#e5e7eb",
+            "domain": false,
+            "ticks": false,
+            "labelPadding": 6
+          },
+          "text": {
+            "fontSize": 13,
+            "color": "#111827"
+          }
+        }
+      }
+    },
+    {
       "name": "listings-by-type",
       "title": "Almost a quarter of Nasdaq's listings are exchange-traded funds",
-      "resourceName": "nasdaq-listed-symbols",
+      "description": "Securities listed on Nasdaq: exchange-traded funds, and everything else by market tier.",
+      "resources": [
+        "nasdaq-listed-symbols"
+      ],
       "specType": "vega-lite",
       "spec": {
         "width": "container",
@@ -133,7 +282,7 @@
             "filter": "datum['Test Issue'] == 'N'"
           },
           {
-            "calculate": "datum.ETF == 'Y' ? 'Exchange-traded funds' : datum['Market Category'] == 'Q' ? 'Global Select Market (largest companies)' : datum['Market Category'] == 'G' ? 'Global Market (mid-size companies)' : datum['Market Category'] == 'S' ? 'Capital Market (smaller companies)' : 'Other'",
+            "calculate": "datum.ETF == 'Y' ? 'Exchange-traded funds' : datum['Market Category'] == 'Q' ? 'Largest companies' : datum['Market Category'] == 'G' ? 'Mid-size companies' : 'Smaller companies'",
             "as": "Listing type"
           },
           {
@@ -151,8 +300,7 @@
         "layer": [
           {
             "mark": {
-              "type": "bar",
-              "color": "#111827"
+              "type": "bar"
             },
             "encoding": {
               "tooltip": [
@@ -165,7 +313,14 @@
                   "type": "quantitative",
                   "format": ","
                 }
-              ]
+              ],
+              "color": {
+                "condition": {
+                  "test": "datum['Listing type'] == 'Exchange-traded funds'",
+                  "value": "#f97316"
+                },
+                "value": "#111827"
+              }
             }
           },
           {
@@ -195,16 +350,39 @@
             },
             "axis": {
               "title": null,
-              "labelLimit": 320
+              "labelFontSize": 13
             }
           },
           "x": {
             "field": "Securities",
             "type": "quantitative",
-            "axis": {
-              "title": "Securities listed",
-              "format": ",d"
+            "axis": null,
+            "scale": {
+              "domain": [
+                0,
+                2000
+              ]
             }
+          }
+        },
+        "config": {
+          "view": {
+            "stroke": null
+          },
+          "axis": {
+            "labelFontSize": 12,
+            "titleFontSize": 12,
+            "titleFontWeight": "normal",
+            "labelColor": "#4b5563",
+            "titleColor": "#4b5563",
+            "gridColor": "#e5e7eb",
+            "domain": false,
+            "ticks": false,
+            "labelPadding": 6
+          },
+          "text": {
+            "fontSize": 13,
+            "color": "#111827"
           }
         }
       }
